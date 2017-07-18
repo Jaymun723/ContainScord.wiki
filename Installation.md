@@ -13,5 +13,4 @@ The bot is launched !!! Now you need to code the commands and the event or grab 
 
 ## For linux
 
-To install node on based Linux distributions see [this](https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions) then type `npm install` to install dependencies of ContainScord. Configure config.json (read [this](https://github.com/Jaymun723/ContainScord/wiki/Configuration) for more information). When your okay type `npm start` use the link to invite the bot to your server and...
-The bot is launched !!! Now you need to code the commands and the event or grab them...
+To install node on based Linux distributions see [this](https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions) then type `npm install` to install dependencies of ContainScord. Configure config.json (read [this](https://github.com/Jaymun723/ContainScord/wiki/Configuration) for more information). When your okay type `npm start` and ContainerScord do is work ! Now let's Code !
