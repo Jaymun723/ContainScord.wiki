@@ -1,0 +1,1 @@
+ContainScord is write in js following the rules of [Standart JS](https://standardjs.com/).
