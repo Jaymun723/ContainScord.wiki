@@ -3,8 +3,13 @@
 ## Get a bot
 
 Fist go to https://discordapp.com/developers/applications/me and click on new app.
-Add a name, a description (optional) and an icon. Ignore the "Redirect URI(s)".
-Then click "Create App". Once done click on "Create a Bot User". Now get the token **Caution keep it secret** and tick "Public Bot".
+![New App](http://i.imgur.com/6FhjaGS.png)
+Add a name, description and icon are optional. Ignore the "Redirect URI(s)". Then click "Create App".
+![Create App](http://i.imgur.com/nmlndLi.png)
+Once done click on "Create a Bot User".
+![Create a Bot User](http://i.imgur.com/KR1q85L.png)
+Now get the token and copy it (we will need this after) **Caution keep it secret** and tick "Public Bot".
+![Setting up the bot user account](http://i.imgur.com/rJRANzh.png)
 
 ## For windows
 
